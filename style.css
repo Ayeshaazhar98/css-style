@@ -1,0 +1,45 @@
+body {
+    background-color: lightgray;
+}
+
+.head-1 {
+    color: darkred;
+    background-color: white;
+}
+
+.first-para {
+    color: gray;
+}
+
+.link-1 {
+    color: green;
+    background-color: whitesmoke;
+}
+
+.link-2 {
+    color: green;
+    background-color: whitesmoke;
+
+}
+
+.link-3 {
+    color: green;
+    background-color: whitesmoke;
+}
+
+.second-para {
+    color: grey;
+}
+
+.third-para {
+    color: orange;
+    background-color: white;
+}
+
+.fourth-para {
+    color: grey;
+}
+
+ul {
+    color: gray;
+}
